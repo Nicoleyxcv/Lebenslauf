@@ -1,0 +1,73 @@
+body{
+    margin:0;
+    background:#111;
+    color:white;
+    font-family:'Fira Code', monospace;
+}
+
+.cv{
+    display:flex;
+    min-height:100vh;
+    font-size: 12px;
+}
+
+
+/* LINKE SEITE */
+
+.sidebar{
+    width:170px;
+    background:#1a1a1a;
+    padding:30px;
+    border-right:1px solid #333;
+}
+
+.profile-pic{
+    width:120px;
+    border:2px solid #ffffff;
+    margin-bottom:30px;
+}
+
+.section{
+    margin-bottom:40px;
+}
+
+.section h2{
+    color:#6ee7b7;
+    font-size:16px;
+    margin-bottom:15px;
+}
+
+.section p{
+    color:#ccc;
+    margin:8px 0;
+}
+
+/* RECHTE SEITE */
+
+.content{
+    flex:1;
+    padding:40px;
+}
+
+.code-block{
+    line-height:1.8;
+    font: size 15px;
+}
+
+/* Farben */
+
+.blue{
+    color:#4fc3f7;
+}
+
+.green{
+    color:#6ee7b7;
+}
+
+.orange{
+    color:#f7b267;
+}
+
+.yellow{
+    color:#ffe66d;
+}
